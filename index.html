@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Insert to your webpage before the </head> -->
+    <script src="sliderengine/jquery.js"></script>
+    <script src="sliderengine/amazingslider.js"></script>
+    <link rel="stylesheet" type="text/css" href="sliderengine/amazingslider-1.css">
+    <script src="sliderengine/initslider-1.js"></script>
+    <!-- End of head section HTML codes -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css"
+        integrity="sha512-1ycn6IcaQQ40/MKBW2W4Rhis/DbILU74C1vSrLJxCq57o941Ym01SwNsOMqvEBFlcgUa6xLiPY/NS5R+E6ztJQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+    <!DOCTYPE html>
+    <html lang="en">
+
+    <head>
+        <meta charset="UTF-8">
+        <title>Home - Saylani Welfare</title>
+
+        <!-- INTERNAL CSS -->
+        <style>
+            body {
+                font-family: Arial;
+                margin: 0;
+                padding: 0;
+                text-align: center;
+            }
+
+            nav {
+
+
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                padding: 15px 40px;
+                background: #F7F4EA
+            }
+
+            .logo img {
+                width: 120px;
+            }
+
+            .nav-links a {
+
+                text-decoration: none;
+                margin-left: 25px;
+                color: black;
+                font-size: 18px;
+            }
+
+            nav a:hover {
+                text-decoration: underline;
+            }
+
+            .logo img {
+
+                width: 120px;
+                margin-top: 15px;
+            }
+
+            section {
+                padding: 30px;
+            }
+
+            .box {
+                display: inline-block;
+                width: 300px;
+                margin: 15px;
+                padding: 15px;
+                border: 1px solid #ddd;
+                border-radius: 10px;
+            }
+
+            .box img {
+                width: 100%;
+                height: 180px;
+                object-fit: cover;
+                border-radius: 10px;
+            }
+
+            h1 {
+                color: black;
+            }
+
+            span {
+                color: greenyellow;
+            }
+
+            h2 {
+                color: #333;
+            }
+
+
+            .hero {
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                padding: 60px;
+                gap: 10px;
+            }
+
+            .hero-text {
+                width: 30%;
+            }
+
+            .hero-text h1 {
+                font-size: 50px;
+                line-height: 1.2;
+            }
+
+           
+
+            .hero-text p {
+                margin-top: 20px;
+                font-size: 22px;
+                line-height: 1.6;
+                color: #555;
+            }
+
+
+            .hero-image {
+
+                width: 55%;
+            }
+
+            .hero-image img {
+                width: 100%;
+                border-radius: 20px;
+            }
+
+            footer {
+                background: #202940;
+                color: white;
+                padding: 20px;
+                margin-top: 40px;
+            }
+        </style>
+    </head>
+
+    <body>
+
+
+        <!-- NAVBAR -->
+        <nav>
+
+            <!-- LOGO -->
+            <div class="logo">
+                <img src="image.jpg" alt="Logo">
+            </div>
+
+            <!-- MENU -->
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="services.html">Services</a>
+                <a href="gallery.html">Gallery</a>
+                <a href="contact.html">Contact Us</a>
+            </div>
+
+        </nav>
+
+
+        <section class="hero">
+
+            <!-- LEFT TEXT -->
+            <div class="hero-text">
+
+                <h1>
+                    Welcome to <br>
+                    <span>Saylani Welfare</span><br>
+                    International Trust
+                </h1>
+
+                <p>
+                    The largest NGO offering free daily meals to underprivileged
+                    families in 63+ areas. Working with local communities to support
+                    those in need across Pakistan.
+                </p>
+
+            </div>
+
+
+            <!-- RIGHT IMAGE -->
+            <div class="hero-image">
+                <img src="image8.jpg" alt="Saylani Welfare">
+            </div>
+
+        </section>
+        <!-- EDUCATION -->
+        <div class="box">
+            <img src="assets/image1.jpg" alt="Education">
+            <h2>📚 Education</h2>
+            <p>Free IT courses, skill development, and student support programs.</p>
+        </div>
+
+        <!-- FOOD SUPPORT -->
+        <div class="box">
+            <img src="assets/image2.jpg" alt="Food Support">
+            <h2>🍲 Food Support</h2>
+            <p>We provide free meals and ration support to needy families.</p>
+        </div>
+
+        <!-- DONATION -->
+        <div class="box">
+            <img src="assets/image3.jpg" alt="Donation">
+            <h2>💰 Donation</h2>
+            <p>Your donations help us continue helping poor communities.</p>
+            <p><b>Contact:</b> 03012345678</p>
+        </div>
+
+
+    </body>
+
+    </html>
+
+
+
+
+
+    <!-- Insert to your webpage where you want to display the slider -->
+    <div class="amazingslider-wrapper" id="amazingslider-wrapper-1"
+        style="display:block;position:relative;max-width:900px;margin:0px auto 56px;">
+        <div class="amazingslider" id="amazingslider-1" style="display:block;position:relative;margin:0 auto;">
+            <ul class="amazingslider-slides" style="display:none;">
+                <li><img src="images/1.jpg" alt="1" title="1" />
+                    <a href="https://saylaniwelfare.com/"><button
+                            class="amazingsliderbutton as-btn-blue-medium">home</button></a>
+                </li>
+                <li><img src="images/6.jpg" alt="6" title="6" />
+                    <a href="https://www.saylanimit.com/enroll"><button
+                            class="amazingsliderbutton as-btn-blue-medium">addmision open</button></a>
+                </li>
+                <li><img src="images/3.jpg" alt="3" title="3" />
+                    <a href="https://lms.saylanimit.com/courses"><button
+                            class="amazingsliderbutton as-btn-blue-medium">lms</button></a>
+                </li>
+                <li><img src="images/4.jpg" alt="4" title="4" />
+                    <a href="https://www.youtube.com/"><button class="amazingsliderbutton as-btn-blue-medium">youtube
+                            link</button></a>
+                </li>
+            </ul>
+            <ul class="amazingslider-thumbnails" style="display:none;">
+                <li><img src="images/1-tn.jpg" alt="1" title="1" /></li>
+                <li><img src="images/6-tn.jpg" alt="6" title="6" /></li>
+                <li><img src="images/3-tn.jpg" alt="3" title="3" /></li>
+                <li><img src="images/4-tn.jpg" alt="4" title="4" /></li>
+            </ul>
+            <div class="amazingslider-engine"><a href="http://amazingslider.com"
+                    title="Responsive Slider jQuery">Responsive Slider jQuery</a></div>
+        </div>
+    </div>
+    <!-- End of body section HTML codes -->
+
+
+
+    <footer>
+        © 2026 Saylani Welfare | All Rights Reserved
+    </footer>
+
+</body>
+
+</html>
